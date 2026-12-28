@@ -242,10 +242,7 @@
         <div id="personalArea"></div>
       </div>
 
-<!--
       <div class="card">
--->
-      <div class="card" id="roomSettings" style="display:none;">
         <h2 class="section-title">入室設定</h2>
         <p class="section-sub">部屋と自分の名前を指定して接続します。</p>
         <div class="field-row">
@@ -746,18 +743,10 @@ const firebaseConfig = {
       return DEFAULT_PLAYER_NAMES.includes(normalized) ? normalized : "";
     }
 
-<!--
     function syncAdminUi() {
       ui.resetBtn.style.display = appState.isAdmin ? "block" : "none";
     }
--->
-    function syncAdminUi() {
-      ui.resetBtn.style.display = appState.isAdmin ? "block" : "none";
-    
-      document.getElementById("roomSettings").style.display =
-        appState.isAdmin ? "block" : "none";
-    } 
-    
+
     function setStatus(message, ok) {
       ui.connectStatus.textContent = message;
       ui.connectStatus.className = `status ${ok ? 'ok' : 'ng'}`;
